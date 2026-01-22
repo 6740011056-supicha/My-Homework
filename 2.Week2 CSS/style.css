@@ -1,0 +1,46 @@
+/* 1. กำหนดพื้นหลังให้ body */
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0; /* ลบขอบขาวรอบตัวเว็บ */
+}
+
+/* 2. รูปแบบส่วนหัว (Header) */
+header {
+    background-color: #336699;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 3. รูปแบบเนื้อหาหลัก (Main Content) */
+main {
+    padding: 20px;
+    margin-bottom: 20px;
+    min-height: 200px; /* เพิ่มความสูงขั้นต่ำให้ดูสวยงาม */
+}
+
+/* 4. รูปแบบส่วนท้าย (Footer) */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* 5. รูปแบบปุ่ม (Button) */
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s; /* เพิ่มลูกเล่นเวลาเอาเมาส์ไปชี้ */
+}
+
+/* แถม: เมื่อนำเมาส์ไปชี้ที่ปุ่มให้เปลี่ยนสีเล็กน้อย */
+button:hover {
+    background-color: #45a049;
+}
